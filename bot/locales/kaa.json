@@ -1,0 +1,98 @@
+{
+    "common": {
+        "back": "⬅️ Artqa",
+        "cancel": "❌ Biykar etiw",
+        "confirm": "✅ Tastıyıqlaw",
+        "yes": "Awa",
+        "no": "Yaq",
+        "skip": "⏭️ Ótkerip jiberiw",
+        "continue": "Dawam etiw ➡️",
+        "save": "💾 Saqlaw",
+        "delete": "🗑️ Óshiriw",
+        "edit": "✏️ Ózgertiw",
+        "loading": "⏳ Júklenip atır...",
+        "error": "❌ Qátelik júz berdi",
+        "success": "✅ Tabıslı!"
+    },
+    "welcome": {
+        "greeting": "👋 Sálem, {name}!",
+        "intro": "🚕 <b>Manzilden Manzilge</b> - Qaraqalpaqstandaǵı eń qolay taxi xızmetine xosh keldińiz!",
+        "select_language": "🌐 Iltimas, tildi tańlań:",
+        "phone_request": "📱 Telefon nomerińizdi jiberiń:",
+        "registration_complete": "✅ Dizimnen óttińiz! Endi taxi shaqırıwıńız múmkin."
+    },
+    "main_menu": {
+        "order_taxi": "🚕 Taxi shaqırıw",
+        "my_trips": "📜 Saparlarm",
+        "profile": "👤 Profil",
+        "support": "💬 Járdem",
+        "become_driver": "🚗 Haydawshı bolıw"
+    },
+    "order": {
+        "enter_pickup": "📍 Qaydan ketesiz?\n\nOrnıńızdı jiberiń yamasa manzildi jazıń:",
+        "enter_destination": "🎯 Qayerge barasız?\n\nManzildi jazıń yamasa lokaciya jiberiń:",
+        "select_car_class": "🚗 Mashina klasın tańlań:",
+        "select_payment": "💳 Tólew usılın tańlań:",
+        "enter_promo": "🎁 Promo kod kiritiń (yamasa ótkerip jiberiń):",
+        "promo_applied": "✅ Promo kod qoyıldı! Shegirme: {discount}",
+        "promo_invalid": "❌ Promo kod nadurıs yamasa múddeti ótken",
+        "add_comment": "💬 Haydawshı ushın izoh qaldırıń (ıqtıyarıy):",
+        "confirm_order": "📋 <b>Buyırtpańızdı tastıyıqlań:</b>\n\n📍 <b>Qaydan:</b> {pickup}\n🎯 <b>Qayerge:</b> {destination}\n🚗 <b>Mashina:</b> {car_class}\n💰 <b>Bahası:</b> {price}",
+        "searching_driver": "🔍 Haydawshı izlenip atır...\n\nIltimas, kútiń.",
+        "driver_not_found": "😔 Ápsuski, házir bos haydawshı tabılmadı.\n\nBiraz kútip qayta urınıp kóriń.",
+        "order_cancelled": "❌ Buyırtpa biykar etildi",
+        "order_completed": "✅ Sapar tamamlandı!\n\nRaxmet! Qayta kóriskenimizge shekem 👋"
+    },
+    "driver_info": {
+        "found": "✅ <b>Haydawshı tabıldı!</b>",
+        "name": "👤 Atı",
+        "car": "🚗 Mashina",
+        "rating": "⭐ Reyting",
+        "eta": "⏱️ Jetip keliw waqtı",
+        "arrived": "📍 Haydawshı jetip keldi!",
+        "trip_started": "▶️ Sapar baslandı!",
+        "call": "📞 Qońıraw etiw",
+        "message": "💬 Xabar jazıw"
+    },
+    "rating": {
+        "request": "⭐ Haydawshıǵa baha beriń:",
+        "comment": "💬 Pikir qaldırıń (ıqtıyarıy):",
+        "thanks": "Pikirińiz ushın raxmet! ⭐"
+    },
+    "profile": {
+        "title": "👤 <b>Sizińi profilińiz</b>",
+        "name": "📝 Atı",
+        "phone": "📱 Telefon",
+        "language": "🌐 Til",
+        "trips": "🚕 Saparlar",
+        "bonus": "🎁 Bonus",
+        "rating": "⭐ Reyting",
+        "edit_name": "✏️ Atın ózgertiw",
+        "edit_phone": "📱 Telefondy ózgertiw",
+        "change_language": "🌐 Tildi ózgertiw",
+        "saved_places": "📍 Saqlanǵan manziller",
+        "add_home": "🏠 Úy manzilın qosıw",
+        "add_work": "🏢 Is manzilın qosıw"
+    },
+    "history": {
+        "title": "📜 <b>Saparlar tariyxı</b>",
+        "empty": "Sizde hali saparlar joq",
+        "date": "📅 Sánesi",
+        "from": "📍 Qaydan",
+        "to": "🎯 Qayerge",
+        "price": "💰 Bahası",
+        "status": "📊 Jaǵdayı"
+    },
+    "support": {
+        "title": "💬 <b>Járdem</b>",
+        "message": "Sorawıńızdı jazıń, tez arada juwap beremiz:",
+        "sent": "✅ Xabarıńız jiberildi! Tez arada juwap beremiz.",
+        "contact": "📞 Baylanıs: {phone}"
+    },
+    "errors": {
+        "unknown_command": "❓ Belgisiz buyrıq. Menyudan paydalanıń.",
+        "invalid_location": "❌ Lokaciya nadurıs. Qayta jiberiń.",
+        "invalid_phone": "❌ Telefon nomeri nadurıs.",
+        "server_error": "⚠️ Server qáteligi. Iltimas, keyinrek urınıp kóriń."
+    }
+}

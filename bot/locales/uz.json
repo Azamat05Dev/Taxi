@@ -1,0 +1,98 @@
+{
+    "common": {
+        "back": "⬅️ Orqaga",
+        "cancel": "❌ Bekor qilish",
+        "confirm": "✅ Tasdiqlash",
+        "yes": "Ha",
+        "no": "Yo'q",
+        "skip": "⏭️ O'tkazib yuborish",
+        "continue": "Davom etish ➡️",
+        "save": "💾 Saqlash",
+        "delete": "🗑️ O'chirish",
+        "edit": "✏️ Tahrirlash",
+        "loading": "⏳ Yuklanmoqda...",
+        "error": "❌ Xatolik yuz berdi",
+        "success": "✅ Muvaffaqiyatli!"
+    },
+    "welcome": {
+        "greeting": "👋 Salom, {name}!",
+        "intro": "🚕 <b>Manzilden Manzilge</b> - Qoraqalpog'istondagi eng qulay taxi xizmatiga xush kelibsiz!",
+        "select_language": "🌐 Iltimos, tilni tanlang:",
+        "phone_request": "📱 Telefon raqamingizni yuboring:",
+        "registration_complete": "✅ Ro'yxatdan o'tdingiz! Endi taxi chaqirishingiz mumkin."
+    },
+    "main_menu": {
+        "order_taxi": "🚕 Taxi chaqirish",
+        "my_trips": "📜 Sayohatlarim",
+        "profile": "👤 Profil",
+        "support": "💬 Yordam",
+        "become_driver": "🚗 Haydovchi bo'lish"
+    },
+    "order": {
+        "enter_pickup": "📍 Qayerdan ketasiz?\n\nJoylashuvingizni yuboring yoki manzilni yozing:",
+        "enter_destination": "🎯 Qayerga borasiz?\n\nManzilni yozing yoki joylashuvni yuboring:",
+        "select_car_class": "🚗 Mashina sinfini tanlang:",
+        "select_payment": "💳 To'lov usulini tanlang:",
+        "enter_promo": "🎁 Promo kod kiriting (yoki o'tkazib yuboring):",
+        "promo_applied": "✅ Promo kod qo'llandi! Chegirma: {discount}",
+        "promo_invalid": "❌ Promo kod noto'g'ri yoki muddati o'tgan",
+        "add_comment": "💬 Haydovchi uchun izoh qoldiring (ixtiyoriy):",
+        "confirm_order": "📋 <b>Buyurtmangizni tasdiqlang:</b>\n\n📍 <b>Qayerdan:</b> {pickup}\n🎯 <b>Qayerga:</b> {destination}\n🚗 <b>Mashina:</b> {car_class}\n💰 <b>Narx:</b> {price}",
+        "searching_driver": "🔍 Haydovchi qidirilmoqda...\n\nIltimos, kuting.",
+        "driver_not_found": "😔 Afsuski, hozircha bo'sh haydovchi topilmadi.\n\nBiroz kutib qayta urinib ko'ring.",
+        "order_cancelled": "❌ Buyurtma bekor qilindi",
+        "order_completed": "✅ Sayohat tugadi!\n\nRahmat! Yana ko'rishguncha 👋"
+    },
+    "driver_info": {
+        "found": "✅ <b>Haydovchi topildi!</b>",
+        "name": "👤 Ism",
+        "car": "🚗 Mashina",
+        "rating": "⭐ Reyting",
+        "eta": "⏱️ Yetib kelish vaqti",
+        "arrived": "📍 Haydovchi yetib keldi!",
+        "trip_started": "▶️ Sayohat boshlandi!",
+        "call": "📞 Qo'ng'iroq qilish",
+        "message": "💬 Xabar yuborish"
+    },
+    "rating": {
+        "request": "⭐ Haydovchiga baho bering:",
+        "comment": "💬 Sharh qoldiring (ixtiyoriy):",
+        "thanks": "Rahmat sizning fikringiz uchun! ⭐"
+    },
+    "profile": {
+        "title": "👤 <b>Sizning profilingiz</b>",
+        "name": "📝 Ism",
+        "phone": "📱 Telefon",
+        "language": "🌐 Til",
+        "trips": "🚕 Sayohatlar",
+        "bonus": "🎁 Bonus",
+        "rating": "⭐ Reyting",
+        "edit_name": "✏️ Ismni o'zgartirish",
+        "edit_phone": "📱 Telefonni o'zgartirish",
+        "change_language": "🌐 Tilni o'zgartirish",
+        "saved_places": "📍 Saqlangan manzillar",
+        "add_home": "🏠 Uy manzilini qo'shish",
+        "add_work": "🏢 Ish manzilini qo'shish"
+    },
+    "history": {
+        "title": "📜 <b>Sayohatlar tarixi</b>",
+        "empty": "Sizda hali sayohatlar yo'q",
+        "date": "📅 Sana",
+        "from": "📍 Qayerdan",
+        "to": "🎯 Qayerga",
+        "price": "💰 Narx",
+        "status": "📊 Holat"
+    },
+    "support": {
+        "title": "💬 <b>Yordam</b>",
+        "message": "Savolingizni yozing, tez orada javob beramiz:",
+        "sent": "✅ Xabaringiz yuborildi! Tez orada javob beramiz.",
+        "contact": "📞 Bog'lanish: {phone}"
+    },
+    "errors": {
+        "unknown_command": "❓ Noma'lum buyruq. Menyudan foydalaning.",
+        "invalid_location": "❌ Joylashuv noto'g'ri. Qaytadan yuboring.",
+        "invalid_phone": "❌ Telefon raqami noto'g'ri. To'g'ri formatda kiriting.",
+        "server_error": "⚠️ Server xatosi. Iltimos, keyinroq urinib ko'ring."
+    }
+}
